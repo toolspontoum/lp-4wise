@@ -1,0 +1,843 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Masterclass DRE - 4Wise Gestão</title>
+    <!-- SEO Meta Tags -->
+    <meta name="description"
+        content="Workshop presencial: Como estruturar e gerir a DRE do seu negócio de forma definitiva para tomada de decisão em alto nível.">
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Styles -->
+    <link rel="stylesheet" href="styles.css">
+    <!-- Three.js Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+</head>
+
+<body>
+
+    <!-- =========================================
+         WebGL Rendering Engine (THREE.JS) - Liquid Navy
+         ========================================= -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- 1) Floating Header -->
+    <header class="header">
+        <div class="container header-container">
+            <div class="logo-wrap">
+                <img src="assets hero/logo branca-4WISE.png" alt="4Wise Academy Logo">
+                <span>Gestão Executiva Oficial</span>
+            </div>
+            <a href="#registration" class="header-cta">
+                Aplicação de Mesa (Privado)
+            </a>
+        </div>
+    </header>
+
+    <!-- 2) Hero (Cinematic Grid) -->
+    <section class="hero">
+        <div class="hero-bg-zoom"></div>
+
+        <div class="container">
+            <div class="hero-content reveal">
+                <h1 class="hero-title">
+                    O GPS do Lucro.<br>Pilote suas margens.
+                </h1>
+
+                <p class="v4-p">
+                    A contabilidade explica o passado para o Fisco. Em 5 horas imersivas, você construirá o painel que
+                    garante as decisões táticas e metas reais para o futuro da sua corporação.
+                </p>
+
+                <div class="hero-actions reveal stagger-1">
+                    <a href="#registration" class="v4-btn"
+                        style="background: var(--v4-gold); color: var(--v4-black) !important;">Submeter Aplicação</a>
+                    <a href="#takeaways" class="v4-btn v4-btn-outline">Explorar Entregáveis</a>
+                </div>
+            </div>
+
+            <div class="hero-visual reveal stagger-2">
+
+                <img src="assets hero/Time - 4wise.png" alt="Board de Especialistas 4Wise Academy">
+            </div>
+        </div>
+    </section>
+
+    <!-- 3) Info Board (Unified Line) -->
+    <div class="info-board">
+        <div class="container info-grid">
+            <div class="info-item reveal">
+                <span class="info-label">Cronograma</span>
+                <span class="info-value">28.FEV • 08h30 – 13h30</span>
+            </div>
+            <div class="info-item reveal">
+                <span class="info-label">Localização</span>
+                <span class="info-value">São Paulo, SP</span>
+            </div>
+            <div class="info-item reveal">
+                <span class="info-label">Exclusividade</span>
+                <span class="info-value">25 Cadeiras Executivas</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4) Diagnóstico de Gestão (Dores) -->
+    <section class="v4-section v4-section-off" id="dores">
+        <div class="container reveal">
+            <div style="margin-bottom: 5rem;">
+                <span class="v4-kicker">Status Quo</span>
+                <h2 class="v4-h2">Você reconhece estes sintomas na sua operação?</h2>
+            </div>
+
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem;">
+                <div style="background: #fff; padding: 4rem; border: 1px solid var(--v4-border); position: relative;">
+                    <div style="width: 30px; height: 4px; background: var(--v4-gold); margin-bottom: 2rem;"></div>
+                    <p
+                        style="font-size: 1.4rem; font-weight: 800; color: var(--v4-black); line-height: 1.4; letter-spacing: -0.02em;">
+                        “O faturamento cresce, mas o lucro nunca aparece no final do mês.”</p>
+                </div>
+                <div style="background: #fff; padding: 4rem; border: 1px solid var(--v4-border); position: relative;">
+                    <div style="width: 30px; height: 4px; background: var(--v4-gold); margin-bottom: 2rem;"></div>
+                    <p
+                        style="font-size: 1.4rem; font-weight: 800; color: var(--v4-black); line-height: 1.4; letter-spacing: -0.02em;">
+                        “Decido o futuro da empresa baseado no saldo da conta, não em dados.”</p>
+                </div>
+                <div style="background: #fff; padding: 4rem; border: 1px solid var(--v4-border); position: relative;">
+                    <div style="width: 30px; height: 4px; background: var(--v4-gold); margin-bottom: 2rem;"></div>
+                    <p
+                        style="font-size: 1.4rem; font-weight: 800; color: var(--v4-black); line-height: 1.4; letter-spacing: -0.02em;">
+                        “Não sei se meu preço está cobrindo meus custos ou se estou pagando para trabalhar.”</p>
+                </div>
+            </div>
+
+            <!-- Card com Textura Industrial [POINT 4] -->
+            <div class="v4-noise-heavy reveal"
+                style="margin-top: 6rem; padding: 6rem; color: #fff; display: flex; justify-content: space-between; align-items: center; border-radius: 2px;">
+                <div style="max-width: 650px; position: relative; z-index: 2;">
+                    <h3 style="font-size: 2.2rem; font-weight: 900; margin-bottom: 1.5rem; letter-spacing: -0.03em;">A
+                        contabilidade resolve seu passado. <br><span style="color: var(--v4-gold);">Nós resolvemos seu
+                            futuro.</span></h3>
+                    <p style="font-size: 1.15rem; color: var(--v4-gray-light); line-height: 1.7; font-weight: 300;">DRE
+                        não é um documento para o contador. É o seu GPS de bordo para pilotar margens e garantir a
+                        escala real do seu negócio.</p>
+                </div>
+                <a href="#registration" class="v4-btn"
+                    style="background: var(--v4-white); color: var(--v4-black) !important; position: relative; z-index: 2;">Retomar
+                    Controle</a>
+            </div>
+        </div>
+    </section>
+
+
+
+    <!-- 4) A Transformação (DRE x Gestão) -->
+    <!-- 5) A Transformação (DRE x Gestão) -->
+    <section class="v4-section">
+        <div class="container reveal">
+            <span class="v4-kicker">Metodologia Industrial</span>
+            <h2 class="v4-h2">Em 5 horas, você deixa de <br>tentar adivinhar e passa a saber</h2>
+
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 5rem;">
+                <div class="v4-industrial-card v4-texture-industrial" data-coord="LAT: 23.55 // LNG: 46.63">
+                    <div>
+                        <span
+                            style="font-family: var(--font-mono); font-size: 0.7rem; color: #cc0000; text-transform: uppercase; letter-spacing: 0.2em;">[ESTADO_ATUAL]</span>
+                        <h4 style="margin-top: 2rem;">Operação Intuicionista</h4>
+                        <p>Faturamento que não vira caixa, confusão entre custos e despesas, e a insegurança crônica de
+                            não saber se pode investir no próximo mês.</p>
+                    </div>
+                    <div class="v4-card-footer">STATUS: RISCO_OPERACIONAL_ALTO</div>
+                </div>
+
+                <div class="v4-noise-heavy v4-industrial-card" data-coord="LOC: V4_BOARD_ROOM"
+                    style="color: #fff; border: none;">
+                    <div style="position: relative; z-index: 2;">
+                        <span
+                            style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--v4-gold); text-transform: uppercase; letter-spacing: 0.2em;">[META_ALVO]</span>
+                        <h4 style="margin-top: 2rem;">Gestão Tecnocrata</h4>
+                        <p style="color: rgba(255,255,255,0.7);">DRE estruturado como ferramenta de ataque. Margens
+                            blindadas, ponto de equilíbrio calculado e domínio total da última linha.</p>
+                    </div>
+                    <div class="v4-card-footer"
+                        style="color: var(--v4-gray-light); border-color: rgba(255,255,255,0.1);">STATUS:
+                        SOBERANIA_DE_CAIXA</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 6) Carrossel de Ativos (Entregáveis) -->
+    <section class="v4-section v4-section-off" id="takeaways">
+        <div class="container reveal">
+            <div class="v4-section-header">
+                <div style="max-width: 700px;">
+                    <span class="v4-kicker">Entregáveis Oficiais</span>
+                    <h2 class="v4-h2" style="margin-bottom: 0;">O Púlpito de Guerra: <br>O que você sai levando</h2>
+                </div>
+            </div>
+
+            <div class="v4-carousel-container">
+                <div class="v4-carousel-track" id="v4-main-carousel">
+                    <!-- Card 1 -->
+                    <div class="v4-card" style="border-top: 4px solid var(--v4-black);">
+                        <div>
+                            <span class="v4-card-num">ATIVO • 01</span>
+                            <h3 style="font-size: 2.2rem; font-weight: 800; line-height: 1.1; margin-bottom: 1.5rem;">
+                                Modelo DRE 4Wise</h3>
+                            <p style="font-size: 1.15rem; color: var(--v4-gray-medium); line-height: 1.6;">O framework
+                                gerencial definitivo, testado em mais de 500 operações, pronto para ser adaptado ao seu
+                                setor.</p>
+                        </div>
+                        <div
+                            style="border-top: 1px solid var(--v4-border); padding-top: 2rem; margin-top: 2rem; font-family: var(--font-mono); font-size: 0.7rem; color: var(--v4-gray-light);">
+                            DOC TYPE: TEMPLATE_GERENCIAL_V4</div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="v4-card" style="border-top: 4px solid var(--v4-black);">
+                        <div>
+                            <span class="v4-card-num">ATIVO • 02</span>
+                            <h3 style="font-size: 2.2rem; font-weight: 800; line-height: 1.1; margin-bottom: 1.5rem;">
+                                Matriz de Margens</h3>
+                            <p style="font-size: 1.15rem; color: var(--v4-gray-medium); line-height: 1.6;">A regra de
+                                ouro para separar Custos de Despesas sem a lentidão da contabilidade tradicional.</p>
+                        </div>
+                        <div
+                            style="border-top: 1px solid var(--v4-border); padding-top: 2rem; margin-top: 2rem; font-family: var(--font-mono); font-size: 0.7rem; color: var(--v4-gray-light);">
+                            DOC TYPE: CALC_MATRIZ_BRUTA</div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="v4-card" style="border-top: 4px solid var(--v4-black);">
+                        <div>
+                            <span class="v4-card-num">ATIVO • 03</span>
+                            <h3 style="font-size: 2.2rem; font-weight: 800; line-height: 1.1; margin-bottom: 1.5rem;">
+                                Ritual do Gestor</h3>
+                            <p style="font-size: 1.15rem; color: var(--v4-gray-medium); line-height: 1.6;">O guia de 60
+                                minutos mensais para você implementar com seu time e auditar a saúde da sua empresa.</p>
+                        </div>
+                        <div
+                            style="border-top: 1px solid var(--v4-border); padding-top: 2rem; margin-top: 2rem; font-family: var(--font-mono); font-size: 0.7rem; color: var(--v4-gray-light);">
+                            DOC TYPE: PROCESS_GOVERNANCE</div>
+                    </div>
+                    <!-- Card 4 -->
+                    <div class="v4-card" style="border-top: 4px solid var(--v4-black);">
+                        <div>
+                            <span class="v4-card-num">ATIVO • 04</span>
+                            <h3 style="font-size: 2.2rem; font-weight: 800; line-height: 1.1; margin-bottom: 1.5rem;">
+                                Plano de 30 Dias</h3>
+                            <p style="font-size: 1.15rem; color: var(--v4-gray-medium); line-height: 1.6;">O roteiro
+                                exato para os seus primeiros 30 dias após o workshop, garantindo a consolidação da nova
+                                gestão.</p>
+                        </div>
+                        <div
+                            style="border-top: 1px solid var(--v4-border); padding-top: 2rem; margin-top: 2rem; font-family: var(--font-mono); font-size: 0.7rem; color: var(--v4-gray-light);">
+                            DOC TYPE: ACTION_PLAN_DEPLOY</div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Premium Navigation Controls (Dashboard Insight) -->
+            <div class="v4-carousel-controls" style="margin-top: 4rem; justify-content: center;">
+                <button class="v4-nav-arrow" id="carousel-prev" aria-label="Anterior">←</button>
+                <button class="v4-nav-arrow" id="carousel-next" aria-label="Próximo">→</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7) “Mão na massa” (Applied methodology) [POINT 7] -->
+    <section class="v4-section">
+        <div class="container reveal">
+            <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 8rem; align-items: start;">
+                <div>
+                    <span class="v4-kicker">Metodologia Aplicada</span>
+                    <h2 class="v4-h2">Não é palestra. <br>É trabalho de campo.</h2>
+                    <p class="v4-p" style="margin-bottom: 4rem;">Traga seus números reais. Você não vai apenas ouvir
+                        teorias; você vai configurar seu painel de comando sob orientação direta de especialistas que
+                        vivem isso diariamente.</p>
+
+                    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 4rem;">
+                        <div style="background: var(--v4-offwhite); padding: 3rem; border: 1px solid var(--v4-border);">
+                            <span
+                                style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 800; color: var(--v4-gold-dark);">01</span>
+                            <h5
+                                style="font-size: 1rem; font-weight: 800; margin-top: 1.5rem; text-transform: uppercase;">
+                                Notebook</h5>
+                            <p style="font-size: 0.85rem; color: var(--v4-gray-medium); margin-top: 0.5rem;">Item
+                                essencial para montagem da sua planilha gerencial.</p>
+                        </div>
+                        <div style="background: var(--v4-offwhite); padding: 3rem; border: 1px solid var(--v4-border);">
+                            <span
+                                style="font-family: var(--font-mono); font-size: 1.5rem; font-weight: 800; color: var(--v4-gold-dark);">02</span>
+                            <h5
+                                style="font-size: 1rem; font-weight: 800; margin-top: 1.5rem; text-transform: uppercase;">
+                                Dados Reais</h5>
+                            <p style="font-size: 0.85rem; color: var(--v4-gray-medium); margin-top: 0.5rem;">3 meses de
+                                extratos ou seu DRE contábil atual.</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div style="position: relative; padding-top: 4rem;">
+                    <div class="v4-industrial-card" data-coord="LOC: IMMERSION_ZONE"
+                        style="background: var(--v4-black); color: #fff; border: none; min-height: 480px; justify-content: center;">
+                        <div style="text-align: center;">
+                            <span class="v4-kicker" style="padding-left: 0; justify-content: center;">Check-in de
+                                Segurança</span>
+                            <h4 style="font-size: 2.2rem; color: var(--v4-gold);">Imersão Tática <br>Total</h4>
+                            <p style="color: rgba(255,255,255,0.6); max-width: 320px; margin: 2rem auto;">Sem
+                                interrupções. Sem distrações. O ambiente é desenhado para que você saia com o bloco de
+                                controle pronto.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <!-- 7) Para quem é -->
+    <section class="v4-section v4-section-off">
+        <div class="container reveal">
+            <span class="v4-kicker">Perfil de Cadeira</span>
+            <h2 class="v4-h2">A quem destinamos este Board</h2>
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1rem; margin-top: 5rem; background: var(--v4-border); border: 1px solid var(--v4-border);">
+                <div style="padding: 4rem 3rem; background: #fff;">
+                    <h4 style="font-weight: 800; font-size: 1.3rem; margin-bottom: 1.5rem; letter-spacing: -0.02em;">
+                        Sócios & Founders</h4>
+                    <p style="color: var(--v4-gray-medium); font-size: 1rem; line-height: 1.6;">Quem precisa de visão
+                        macro para expandir ou sanear o caixa.</p>
+                </div>
+                <div style="padding: 4rem 3rem; background: #fff;">
+                    <h4 style="font-weight: 800; font-size: 1.3rem; margin-bottom: 1.5rem; letter-spacing: -0.02em;">
+                        CFOs & Diretores</h4>
+                    <p style="color: var(--v4-gray-medium); font-size: 1rem; line-height: 1.6;">Executivos que buscam
+                        refinar a leitura tática e governança financeira.</p>
+                </div>
+                <div style="padding: 4rem 3rem; background: #fff;">
+                    <h4 style="font-weight: 800; font-size: 1.3rem; margin-bottom: 1.5rem; letter-spacing: -0.02em;">
+                        Gestores de Unidade</h4>
+                    <p style="color: var(--v4-gray-medium); font-size: 1rem; line-height: 1.6;">Líderes que respondem
+                        por centros de custos e metas de lucro.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8) Conteúdo aplicado (Ementa Completa) [POINT 8] -->
+    <section class="v4-section">
+        <div class="container reveal">
+            <div
+                style="display: flex; justify-content: center; align-items: flex-end; margin-bottom: 6rem; text-align: center;">
+                <div style="max-width: 800px;">
+                    <span class="v4-kicker">Ementa Técnica</span>
+                    <h2 class="v4-h2" style="margin-bottom: 0;">O que você domina <br><span
+                            style="color: var(--v4-gray-light); font-weight: 400;">(Sem jargão, com aplicação
+                            real)</span></h2>
+                </div>
+            </div>
+
+            <div
+                style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; border-top: 1px solid var(--v4-border);">
+                <!-- Coluna 1 -->
+                <div>
+                    <div
+                        style="padding: 2.5rem 0; border-bottom: 1px solid var(--v4-border); display: grid; grid-template-columns: 80px 1fr; gap: 2rem; align-items: center;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; font-size: 1.5rem; color: var(--v4-gold-dark);">01.</span>
+                        <p style="font-weight: 600; font-size: 1.25rem;">DRE contábil x gerencial (o que importa na
+                            gestão)</p>
+                    </div>
+                    <div
+                        style="padding: 2.5rem 0; border-bottom: 1px solid var(--v4-border); display: grid; grid-template-columns: 80px 1fr; gap: 2rem; align-items: center;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; font-size: 1.5rem; color: var(--v4-gold-dark);">02.</span>
+                        <p style="font-weight: 600; font-size: 1.25rem;">Competência x caixa (o essencial para não errar
+                            a leitura)</p>
+                    </div>
+                    <div
+                        style="padding: 2.5rem 0; border-bottom: 1px solid var(--v4-border); display: grid; grid-template-columns: 80px 1fr; gap: 2rem; align-items: center;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; font-size: 1.5rem; color: var(--v4-gold-dark);">03.</span>
+                        <p style="font-weight: 600; font-size: 1.25rem;">Receita, custos, despesas e resultado
+                            (estrutura que dá clareza)</p>
+                    </div>
+                    <div
+                        style="padding: 2.5rem 0; border-bottom: 1px solid var(--v4-border); display: grid; grid-template-columns: 80px 1fr; gap: 2rem; align-items: center;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; font-size: 1.5rem; color: var(--v4-gold-dark);">04.</span>
+                        <p style="font-weight: 600; font-size: 1.25rem;">Margem bruta e margem de contribuição</p>
+                    </div>
+                </div>
+                <!-- Coluna 2 -->
+                <div>
+                    <div
+                        style="padding: 2.5rem 0; border-bottom: 1px solid var(--v4-border); display: grid; grid-template-columns: 80px 1fr; gap: 2rem; align-items: center;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; font-size: 1.5rem; color: var(--v4-gold-dark);">05.</span>
+                        <p style="font-weight: 600; font-size: 1.25rem;">Despesas fixas x variáveis</p>
+                    </div>
+                    <div
+                        style="padding: 2.5rem 0; border-bottom: 1px solid var(--v4-border); display: grid; grid-template-columns: 80px 1fr; gap: 2rem; align-items: center;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; font-size: 1.5rem; color: var(--v4-gold-dark);">06.</span>
+                        <p style="font-weight: 600; font-size: 1.25rem;">Ponto de equilíbrio</p>
+                    </div>
+                    <div
+                        style="padding: 2.5rem 0; border-bottom: 1px solid var(--v4-border); display: grid; grid-template-columns: 80px 1fr; gap: 2rem; align-items: center;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; font-size: 1.5rem; color: var(--v4-gold-dark);">07.</span>
+                        <p style="font-weight: 600; font-size: 1.25rem;">Análise vertical/horizontal</p>
+                    </div>
+                    <div
+                        style="padding: 2.5rem 0; border-bottom: 1px solid var(--v4-border); display: grid; grid-template-columns: 80px 1fr; gap: 2rem; align-items: center;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; font-size: 1.5rem; color: var(--v4-gold-dark);">08.</span>
+                        <p style="font-weight: 600; font-size: 1.25rem;">Ritual mensal do gestor (60 min para decidir
+                            com método)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9) Agenda do dia [POINT 9] -->
+    <section class="v4-section v4-section-off">
+        <div class="container reveal">
+            <span class="v4-kicker">Programação Logística</span>
+            <h2 class="v4-h2">Agenda Completa</h2>
+            <div class="v4-timeline" style="margin-top: 5rem;">
+                <div class="v4-timeline-item">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem;">08H30</span>
+                        <div>
+                            <h4>Welcome Coffee + Recepção</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="v4-timeline-item">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem;">09H00</span>
+                        <div>
+                            <h4>Abertura: DRE como ferramenta de gestão</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="v4-timeline-item">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem;">09H15</span>
+                        <div>
+                            <h4>Estrutura do DRE (contábil x gerencial)</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="v4-timeline-item active">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem; color: var(--v4-gold);">10H15</span>
+                        <div>
+                            <h4>Mão na massa: montando o DRE do negócio (classificação guiada)</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="v4-timeline-item">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem;">11H00</span>
+                        <div>
+                            <h4>Coffee Break</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="v4-timeline-item">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem;">11H30</span>
+                        <div>
+                            <h4>Leitura gerencial: margens, despesas, tendências e decisões</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="v4-timeline-item">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem;">12H30</span>
+                        <div>
+                            <h4>Ponto de equilíbrio + ritual mensal do DRE</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="v4-timeline-item">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem;">13H10</span>
+                        <div>
+                            <h4>Plano de ação (30 dias) + encerramento</h4>
+                        </div>
+                    </div>
+                </div>
+                <div class="v4-timeline-item">
+                    <div style="display: flex; gap: 4rem; align-items: baseline;">
+                        <span
+                            style="font-family: var(--font-mono); font-weight: 800; min-width: 80px; font-size: 1.1rem;">13H30</span>
+                        <div>
+                            <h4 style="color: var(--v4-gray-light);">Fim</h4>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 13) Banner “Última chamada” [POINT 10] -->
+    <section class="v4-section v4-noise-heavy" style="padding: 10rem 0; color: #fff;">
+        <div class="container" style="position: relative; z-index: 5; text-align: center;">
+            <span
+                style="display: inline-block; padding: 0.5rem 1.5rem; background: var(--v4-gold); color: #000; font-weight: 900; text-transform: uppercase; margin-bottom: 3rem;">Últimas
+                25 Vagas</span>
+            <h2
+                style="font-size: clamp(2.5rem, 6vw, 4.5rem); font-weight: 900; line-height: 1; letter-spacing: -0.05em; margin-bottom: 2rem;">
+                Soberania de Caixa em 5 Horas</h2>
+            <a href="#registration" class="v4-btn" style="background: #fff; color: #000 !important;">Ir para
+                inscrição</a>
+        </div>
+    </section>
+
+
+    <!-- 14) Registro (Protocolo de Inscrição) -->
+    <section class="v4-section v4-section-off" id="registration">
+        <div class="container reveal">
+            <div style="display: grid; grid-template-columns: 4fr 6fr; gap: 8rem; align-items: start;">
+                <!-- Summary Column -->
+                <div>
+                    <span class="v4-kicker">Checkout de Elite</span>
+                    <h2 class="v4-h2" style="font-size: 3rem;">Protocolo de <br>Inscrição Individual</h2>
+                    <p class="v4-p" style="font-size: 1.1rem; margin-bottom: 4rem;">Sua vaga só é confirmada após a
+                        validação dos dados corporativos e processamento do aporte.</p>
+
+                    <div
+                        style="background: var(--v4-white); border: 1px solid var(--v4-border); border-top: 4px solid var(--v4-black); padding: 4rem;">
+                        <span
+                            style="font-family: var(--font-mono); font-size: 0.7rem; color: var(--v4-gray-light); text-transform: uppercase;">INVESTIMENTO_SUMMARY</span>
+                        <div style="margin-top: 3rem; display: flex; flex-direction: column; gap: 1.5rem;">
+                            <div
+                                style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--v4-border); padding-bottom: 1rem;">
+                                <span style="font-weight: 500;">Cadeira Executiva (Presencial)</span>
+                                <span style="font-weight: 700;">R$ 497,00</span>
+                            </div>
+                            <div
+                                style="display: flex; justify-content: space-between; border-bottom: 1px solid var(--v4-border); padding-bottom: 1rem;">
+                                <span style="font-weight: 500;">Kit DRE 4Wise + Materiais</span>
+                                <span style="font-weight: 700; color: #22c55e;">INCLUSO</span>
+                            </div>
+                            <div style="display: flex; justify-content: space-between; padding-top: 1rem;">
+                                <span style="font-weight: 900; font-size: 1.2rem;">TOTAL</span>
+                                <div style="text-align: right;">
+                                    <span style="font-weight: 900; font-size: 1.8rem; display: block;">12x R$
+                                        49,70</span>
+                                    <span style="font-size: 0.8rem; color: var(--v4-gray-light);">OU R$ 497 À
+                                        VISTA</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Form Column -->
+                <div
+                    style="background: var(--v4-white); border: 1px solid var(--v4-black); padding: clamp(2rem, 5vw, 6rem); box-shadow: 40px 40px 0px rgba(0,0,0,0.03);">
+                    <form id="v4-final-form" style="display: flex; flex-direction: column; gap: 2.5rem;">
+                        <div class="v4-input-group">
+                            <label
+                                style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--v4-black); display: block; margin-bottom: 0.8rem;">Nome
+                                Completo</label>
+                            <input type="text" name="nome" placeholder="Como impresso na credencial..." required
+                                style="width: 100%; padding: 1.5rem; border: 1px solid var(--v4-border); font-family: var(--font-primary); font-size: 1rem; outline: none; transition: border-color 0.3s;">
+                        </div>
+
+                        <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 2rem;">
+                            <div class="v4-input-group">
+                                <label
+                                    style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--v4-black); display: block; margin-bottom: 0.8rem;">E-mail
+                                    Corporativo</label>
+                                <input type="email" name="email" placeholder="ex: ceo@empresa.com" required
+                                    style="width: 100%; padding: 1.5rem; border: 1px solid var(--v4-border); font-family: var(--font-primary); font-size: 1rem; outline: none;">
+                            </div>
+                            <div class="v4-input-group">
+                                <label
+                                    style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--v4-black); display: block; margin-bottom: 0.8rem;">WhatsApp</label>
+                                <input type="tel" name="whatsapp" placeholder="(11) 99999-9999" required
+                                    style="width: 100%; padding: 1.5rem; border: 1px solid var(--v4-border); font-family: var(--font-primary); font-size: 1rem; outline: none;">
+                            </div>
+                        </div>
+
+                        <div class="v4-input-group">
+                            <label
+                                style="font-family: var(--font-mono); font-size: 0.75rem; font-weight: 700; text-transform: uppercase; color: var(--v4-black); display: block; margin-bottom: 0.8rem;">Cargo
+                                / Função</label>
+                            <input type="text" name="cargo" placeholder="Ex: Diretor de Operações" required
+                                style="width: 100%; padding: 1.5rem; border: 1px solid var(--v4-border); font-family: var(--font-primary); font-size: 1rem; outline: none;">
+                        </div>
+
+                        <button type="submit" class="v4-btn" style="width: 100%; padding: 2rem; font-size: 1rem;">
+                            Validar Credencial & Submeter
+                        </button>
+
+                        <p
+                            style="font-size: 0.75rem; color: var(--v4-gray-light); text-align: center; line-height: 1.5;">
+                            Ao clicar, você concorda com nossos termos de governança e política de privacidade.
+                            <br>Processamento seguro via criptografia de 256 bits.
+                        </p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 15) Footer (Industrial Portfolio) -->
+    <footer class="footer" style="background: var(--v4-black); color: #fff; padding: 4rem 0;">
+        <div class="container">
+            <div
+                style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 3rem; align-items: center; text-align: left;">
+
+                <!-- Logo -->
+                <div class="footer-brand">
+                    <img src="assets hero/logo branca-4WISE.png" alt="4Wise Gestão Oficial"
+                        style="height: 30px; opacity: 0.85;">
+                </div>
+
+                <!-- Contact Column -->
+                <div style="display: flex; flex-direction: column; gap: 0.4rem;">
+                    <a href="tel:1151944444"
+                        style="color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.95rem; font-weight: 300;">(11)
+                        5194-4444</a>
+                    <a href="mailto:contato@4wise.com.br"
+                        style="color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.95rem; font-weight: 300;">contato@4wise.com.br</a>
+                    <a href="https://www.4wise.com.br" target="_blank"
+                        style="color: rgba(255,255,255,0.7); text-decoration: none; font-size: 0.95rem; font-weight: 300;">www.4wise.com.br</a>
+                </div>
+
+                <!-- Address Column -->
+                <div
+                    style="display: flex; flex-direction: column; gap: 0.2rem; color: rgba(255,255,255,0.4); font-size: 0.85rem; line-height: 1.5; font-weight: 300;">
+                    <strong style="color: rgba(255,255,255,0.8); font-weight: 500;">Helbor Dual Patteo Mogilar</strong>
+                    <p style="margin: 0;">Av. Carlos Ferreira Lopes, 703 | Sala 1518</p>
+                    <p style="margin: 0;">Mogi das Cruzes - SP 08773-490</p>
+                </div>
+
+            </div>
+
+            <!-- Minimal Copyright Bar -->
+            <div
+                style="margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid rgba(255,255,255,0.03); display: flex; justify-content: center; align-items: center;">
+                <p
+                    style="font-family: var(--font-mono); font-size: 0.6rem; color: rgba(255,255,255,0.1); text-transform: uppercase;">
+                    © 2026 4Wise Gestão Industrial
+                </p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // ==========================================
+            // THREE.JS AWWWARDS-LEVEL CINEMATIC ENGINE
+            // Architectural Wireframe Monoliths (Corporate Trust)
+            // ==========================================
+            function initThreeJS() {
+                const canvas = document.getElementById('webgl-canvas');
+                if (!canvas || !window.THREE) return;
+
+                const scene = new THREE.Scene();
+                // Deep, dark fog to hide edges and blend into CSS Navy base
+                scene.fog = new THREE.FogExp2(0x030712, 0.035);
+
+                const camera = new THREE.PerspectiveCamera(60, window.innerWidth / window.innerHeight, 0.1, 1000);
+                camera.position.set(0, 0, 30);
+
+                const renderer = new THREE.WebGLRenderer({ canvas: canvas, alpha: true, antialias: true });
+                renderer.setPixelRatio(Math.min(window.devicePixelRatio, 1.5));
+                renderer.setSize(window.innerWidth, window.innerHeight);
+
+                // --- Geometry: The Architectural Monoliths (Wireframe) ---
+                // We utilize edges to pass an "Analytic / Structural / Financial" vibe
+                // instead of flashy floating cubes.
+
+                const group = new THREE.Group();
+
+                // Create 3 majestic wireframe cubes (Monoliths)
+                const sizes = [15, 25, 35];
+                sizes.forEach((s, ix) => {
+                    const geo = new THREE.BoxGeometry(s, s, s);
+                    const edges = new THREE.EdgesGeometry(geo);
+                    const lineMat = new THREE.LineBasicMaterial({
+                        color: 0x1f3b60, // Very subtle, dim slate blue
+                        transparent: true,
+                        opacity: 0.15 - (ix * 0.03) // Giant ones are more transparent
+                    });
+                    const monolite = new THREE.LineSegments(edges, lineMat);
+
+                    // Offset them slightly for a layered parallax effect
+                    monolite.rotation.set(Math.random(), Math.random(), Math.random());
+                    group.add(monolite);
+                });
+
+                scene.add(group);
+
+                let targetScrollY = 0;
+                let currentScrollY = 0;
+
+                window.addEventListener('scroll', () => { targetScrollY = window.scrollY; }, { passive: true });
+                window.addEventListener('resize', () => {
+                    camera.aspect = window.innerWidth / window.innerHeight;
+                    camera.updateProjectionMatrix();
+                    renderer.setSize(window.innerWidth, window.innerHeight);
+                }, { passive: true });
+
+                function animate() {
+                    requestAnimationFrame(animate);
+
+                    // --- Scroll Binding (The Power of Control) ---
+                    // The monoliths rotate MAINLY based on scroll. 
+                    // When the user stops scrolling, the animation almost freezes (very slight idle rotation).
+                    // This creates a sense of absolute executive control.
+
+                    currentScrollY += (targetScrollY - currentScrollY) * 0.05;
+
+                    // Idle rotation (virtually frozen, highly professional)
+                    group.rotation.y += 0.0002;
+                    group.rotation.x += 0.0001;
+
+                    // Scroll-driven rotation (Responsive Parallax)
+                    group.rotation.y = currentScrollY * 0.0005;
+                    group.rotation.z = currentScrollY * 0.0002;
+
+                    renderer.render(scene, camera);
+                }
+
+                animate();
+            }
+
+            setTimeout(initThreeJS, 100);
+
+            // ==========================================
+            // UI INTERACTION SCRIPTS (INDUSTRIAL RIGOR)
+            // ==========================================
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('in-view');
+                        // If it's a timeline item, mark as active
+                        if (entry.target.classList.contains('v4-timeline-item')) {
+                            entry.target.classList.add('active');
+                        }
+                    }
+                });
+            }, { threshold: 0.2, rootMargin: "0px 0px -50px 0px" });
+
+            document.querySelectorAll('.reveal, .v4-timeline-item').forEach(el => observer.observe(el));
+
+            // ==========================================
+            // V4 INDUSTRIAL CAROUSEL (Manual Control)
+            // ==========================================
+            const track = document.getElementById('v4-main-carousel');
+            const nextBtn = document.getElementById('carousel-next');
+            const prevBtn = document.getElementById('carousel-prev');
+
+            if (track && nextBtn && prevBtn) {
+                const scrollAmount = 400; // Average card width
+
+                nextBtn.addEventListener('click', () => {
+                    track.scrollBy({ left: scrollAmount, behavior: 'smooth' });
+                });
+
+                prevBtn.addEventListener('click', () => {
+                    track.scrollBy({ left: -scrollAmount, behavior: 'smooth' });
+                });
+            }
+
+            // ==========================================
+            // V4 PROTOCOLO DE INSCRIÇÃO (FORM LOGIC)
+            // ==========================================
+            const finalForm = document.getElementById('v4-final-form');
+            if (finalForm) {
+                finalForm.addEventListener('submit', async (e) => {
+                    e.preventDefault();
+
+                    const btn = finalForm.querySelector('button');
+                    const originalHTML = btn.innerHTML;
+
+                    // FormData Extraction
+                    const formData = new FormData(finalForm);
+                    const payload = {
+                        nome: formData.get('nome'),
+                        email: formData.get('email'),
+                        whatsapp: formData.get('whatsapp'),
+                        cargo: formData.get('cargo')
+                    };
+
+                    // Human-Centric Loader
+                    btn.disabled = true;
+                    btn.innerHTML = `<span style="font-family: var(--font-mono); font-size: 0.75rem;">PROCESSANDO...</span>`;
+                    btn.style.background = "#333";
+
+                    try {
+                        await fetch('https://script.google.com/macros/s/AKfycbzis8yGGz_NuG8fA26POmfL39LEDeisikioo8WjAHbTGHo_1jBN4jti9WIn51AU6oGh/exec', {
+                            method: 'POST',
+                            mode: 'no-cors',
+                            cache: 'no-cache',
+                            headers: { 'Content-Type': 'application/json' },
+                            body: JSON.stringify(payload)
+                        });
+
+                        // Premium Success Transition (No jumps, no nerd talk)
+                        const container = finalForm.parentElement;
+                        container.style.minHeight = container.offsetHeight + "px"; // Stabilizes height
+                        container.style.transition = "opacity 0.6s ease";
+                        container.style.opacity = "0";
+
+                        setTimeout(() => {
+                            container.innerHTML = `
+                                <div style="text-align: center; padding: 4rem 2rem; animation: revealUp 0.8s forwards;">
+                                    <div style="width: 60px; height: 60px; border: 2px solid var(--v4-gold); border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 2.5rem;">
+                                        <span style="color: var(--v4-gold); font-size: 1.5rem;">✓</span>
+                                    </div>
+                                    <h3 style="font-size: 2rem; font-weight: 800; margin-bottom: 1.5rem; letter-spacing: -0.02em;">Inscrição Recebida</h3>
+                                    <p style="color: var(--v4-gray-medium); line-height: 1.6; font-size: 1.1rem; max-width: 400px; margin: 0 auto 3rem;">
+                                        Sua solicitação foi processada com sucesso. Nossa equipe executiva entrará em contato com você em breve.
+                                    </p>
+                                    
+                                    <a href="https://wa.me/551151944444" target="_blank" class="v4-btn" style="width: 100%; text-decoration: none; padding: 1.5rem; font-size: 0.9rem; background: #25D366; color: #fff !important;">
+                                        Falar com Consultor Agora
+                                    </a>
+                                    
+                                    <p style="margin-top: 2rem; font-size: 0.75rem; color: var(--v4-gray-light);">
+                                        Resposta prioritária via WhatsApp
+                                    </p>
+                                </div>
+                            `;
+                            container.style.opacity = "1";
+                        }, 600);
+
+                    } catch (error) {
+                        btn.disabled = false;
+                        btn.innerHTML = "TENTAR NOVAMENTE";
+                        btn.style.background = "var(--v4-black)";
+                    }
+                });
+            }
+        });
+    </script>
+</body>
+
+</html>
